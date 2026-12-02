@@ -354,7 +354,7 @@ wheels = [
 
 [[package]]
 name = "longfellow-vectors"
-version = "0.1.0"
+version = "0.2.0"
 source = { editable = "../../languages/python" }
 dependencies = [
     { name = "cbor2" },
@@ -412,7 +412,7 @@ requires-dist = [
     { name = "cbor2", specifier = ">=5" },
     { name = "cryptography", specifier = ">=42" },
     { name = "longfellow-vectors", editable = "../../languages/python" },
-    { name = "pylongfellow", specifier = "==0.8.0" },
+    { name = "pylongfellow", specifier = "==0.9.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -459,7 +459,7 @@ wheels = [
 
 [[package]]
 name = "pylongfellow"
-version = "0.8.0"
+version = "0.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cbor2" },
@@ -467,16 +467,16 @@ dependencies = [
     { name = "cryptography" },
     { name = "zstandard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f4/14/f3af516a25f1559b033033d766b06de0d1b6fc7890bb6467b8181503b318/pylongfellow-0.8.0.tar.gz", hash = "sha256:74903c250e7cf866d460e3abb12e809f082b45c0a166f107f35f03b2f840755a", size = 36933627, upload-time = "2026-11-14T15:33:27.069Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/14/0c/9157e93e22444f7cfbcf70251264f950f8be58cbb0200a43f6163ecc7581/pylongfellow-0.9.0.tar.gz", hash = "sha256:5d56ea0ad884672d39cc5ec0211c994088a46cc2183b9f22702e08063a05ea69", size = 38217990, upload-time = "2026-12-02T23:16:21.344Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/b3/374b02ccbad76d251396ff24eacc128a6236a12f432a8f27c4641a3cc6db/pylongfellow-0.8.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:75e8804e0daa0992bc8396ed3f05fed7ce299ede4c1dc0faf769ab635064a4d7", size = 3477147, upload-time = "2026-11-14T15:33:12.502Z" },
-    { url = "https://files.pythonhosted.org/packages/c6/b8/f6509e190ebdabb6b42e722a5a7e11291ba79874a6087b387f1a9340828f/pylongfellow-0.8.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:3ff72b1df0f42d0d892030c2bc551ffe10b1c282c0d074c983f1a05c5540c8c7", size = 5132157, upload-time = "2026-11-14T15:33:14.257Z" },
-    { url = "https://files.pythonhosted.org/packages/87/c5/9565eb37057cd08a74e9db080f226a31367c73f0cc9a1260251de87c6027/pylongfellow-0.8.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:52fbdb7ef60403785ef86d2ec1700fc05ae7e7d320f45d85b64e0f172eaa52cc", size = 3477143, upload-time = "2026-11-14T15:33:15.9Z" },
-    { url = "https://files.pythonhosted.org/packages/41/a3/4c00472223342a8f3f715c2ebf222513e5225e040154c168edfad2d31657/pylongfellow-0.8.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:8f0ef9bba60383ff31a85f311719fdc5271cd3624da7979a79092885eed00e5f", size = 5132165, upload-time = "2026-11-14T15:33:17.583Z" },
-    { url = "https://files.pythonhosted.org/packages/bb/9f/f6c9627f2b62e13b2dce88a7cd1973f33b2a3e5d407c7d35ad56f3fea206/pylongfellow-0.8.0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:8349bcce347aadf0783f446aed19c218fe1ff107771ce72341e891365f71635c", size = 3477144, upload-time = "2026-11-14T15:33:19.221Z" },
-    { url = "https://files.pythonhosted.org/packages/4f/2c/1926927f2b1d30e9e93126d25ba10c96c297d0abb793de124b0bf8020a3f/pylongfellow-0.8.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:580f43e81ef00d044b543c421c75edddd743121bc47f3089e80d7f46fd47e675", size = 5132165, upload-time = "2026-11-14T15:33:21.067Z" },
-    { url = "https://files.pythonhosted.org/packages/10/b8/211a5aa7f32d0d511ef8f90719024a251ad3ae2eec334ffd99137a4f5279/pylongfellow-0.8.0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:f8b124a8a03ce88081cc29337bd690ed5faed0b40692bff65960695973f3c3ef", size = 3477144, upload-time = "2026-11-14T15:33:22.869Z" },
-    { url = "https://files.pythonhosted.org/packages/8e/ec/88fa8896af0d8d5af8ae4004f325c1bf2a7419beacbb5622a84aa8673c69/pylongfellow-0.8.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:8da0124a98bc4623148a72fd18e868df49df547297f5d98c71f73a6b47d73ccd", size = 5132161, upload-time = "2026-11-14T15:33:24.889Z" },
+    { url = "https://files.pythonhosted.org/packages/18/ae/371da8357d6491c40656ba1d0b82339f90c986eed0ea448a7046b99aa31f/pylongfellow-0.9.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:050afdcbad7c086ae7b6a9964d3352727e02dd734698ca75963e252cdbb2036d", size = 3382907, upload-time = "2026-12-02T23:16:08.583Z" },
+    { url = "https://files.pythonhosted.org/packages/55/6e/f54b6dcc6ae46e3be03f52c5da43a418603b8e4262f1e1b5fa03c84ba91e/pylongfellow-0.9.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:089a890e3e923f2c82bf4fd31fad1d64adf0b580f6fceb7f2f45678fadb1fd4f", size = 5010169, upload-time = "2026-12-02T23:16:10.331Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/2d/a4020c9975c1b6ce7bda0c98b78f6d8ad35331dcae48a255f007510ab74c/pylongfellow-0.9.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:3ad532e5c05b9bb0ac5d47bf6f32d45cfba56bd098d35cb61ff8a08c7f43c0ce", size = 3382904, upload-time = "2026-12-02T23:16:11.861Z" },
+    { url = "https://files.pythonhosted.org/packages/aa/1d/c86310d27809ae6a4d7cfca599d159bdf1e8ef9cd46ff2db2e13cded4c87/pylongfellow-0.9.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:d4b9c96687d2af090349d9068adea4d64af23438b8de7470e621424435218350", size = 5010181, upload-time = "2026-12-02T23:16:13.205Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/39/5a725269c697d26e07b37e959bb68f61b4d4ce92be90a5c4d51ddb0eb955/pylongfellow-0.9.0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:ff1369ecd879407b59c28ee01254f737b2736a94caeab9b8aab0df2f9b7109e5", size = 3382906, upload-time = "2026-12-02T23:16:14.673Z" },
+    { url = "https://files.pythonhosted.org/packages/96/88/b81f5ba078d78af6b650edcc13ac25df915a481da7673aa6140f5638692a/pylongfellow-0.9.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:3875b253fb51e6b9b91279504b73de733ff485f45f201c8796dd461299936134", size = 5010182, upload-time = "2026-12-02T23:16:16.298Z" },
+    { url = "https://files.pythonhosted.org/packages/11/2d/aa578193f334a287f732d40705325c81f39aa05badf24cd4ae89e58d41b0/pylongfellow-0.9.0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:45f59a67ad11ae4f1f6afb78a390020a84220a7bcd9f112b52bb36230f5d49d3", size = 3382906, upload-time = "2026-12-02T23:16:17.919Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/b1/8c098ef786a65d27ad088fa155671b556e100c097c4ff336f396a02aa9a0/pylongfellow-0.9.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:10ddd8210ca8bab4dc2823de728f0b688d02b74447ff7de109814eef9b1d15a6", size = 5010172, upload-time = "2026-12-02T23:16:19.232Z" },
 ]
 
 [[package]]
